@@ -19,7 +19,7 @@ dependencies = [
 gpu = [
     "torch>=2.0.0",
     "diffusers>=0.38.0",
-    "transformers>=4.35.0",
+    "transformers>=5.20.2",
     "accelerate>=0.25.0",
     "controlnet-aux>=0.0.9",
     "safetensors",
